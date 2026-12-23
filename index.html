@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PaperMind — Paper-Trading AI Agent &amp; Voice Command Center</title>
+  <meta name="description" content="PaperMind is a frontend-only, mock-data cockpit for a self-improving paper-trading AI agent with a voice command center. PAPER / SIMULATED only — no real orders, no broker APIs.">
+  <meta name="theme-color" content="#070A10">
+  <meta name="color-scheme" content="dark">
+
+  <!-- PWA / Add-to-Home-Screen ready -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PaperMind">
+  <meta name="application-name" content="PaperMind">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="styles/tokens.css?v=8">
+  <link rel="stylesheet" href="styles/base.css?v=8">
+  <link rel="stylesheet" href="styles/components.css?v=8">
+  <link rel="stylesheet" href="styles/layout.css?v=8">
+  <link rel="stylesheet" href="styles/views.css?v=8">
+</head>
+<body>
+  <a class="sr-only" href="#main-view">Skip to main content</a>
+
+  <!-- Ambient liquid-glass backdrop (never neon clutter) -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Glass Bar (populated by app.js) -->
+    <div class="topbar-wrap">
+      <header class="topbar" id="topbar" aria-label="Primary"></header>
+    </div>
+
+    <!-- Switchable views -->
+    <main class="view-wrap" id="main-view" tabindex="-1" aria-live="off"></main>
+
+    <!-- Mobile bottom glass tab bar -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Primary mobile navigation"></nav>
+  </div>
+
+  <!-- Overlay roots -->
+  <div id="modal-root"></div>
+  <div id="drawer-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Frontend-only, zero-build: plain scripts attach to window.PT -->
+  <script src="scripts/icons.js?v=8"></script>
+  <script src="scripts/data.js?v=8"></script>
+  <script src="scripts/market.js?v=8"></script>
+  <script src="scripts/ui.js?v=8"></script>
+  <script src="scripts/store.js?v=8"></script>
+  <script src="scripts/sound.js?v=8"></script>
+  <script src="scripts/charts.js?v=8"></script>
+  <script src="scripts/parser.js?v=8"></script>
+  <script src="scripts/voice.js?v=8"></script>
+  <script src="scripts/views/overview.js?v=8"></script>
+  <script src="scripts/views/ledger.js?v=8"></script>
+  <script src="scripts/views/lab.js?v=8"></script>
+  <script src="scripts/views/skills.js?v=8"></script>
+  <script src="scripts/views/settings.js?v=8"></script>
+  <script src="scripts/app.js?v=8"></script>
+</body>
+</html>
